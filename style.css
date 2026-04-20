@@ -10,6 +10,8 @@
   --danger: #ef4444;
   --success: #10b981;
   --bg-hover: #8b5cf6;
+  --bg-hover2:rgb(30, 220, 30);
+}
 }
 
 * {
@@ -107,6 +109,11 @@ h2 {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 10px;
   color: var(--text-main);
+}
+
+.task-list li:hover {
+  border: 1px solid rgb(30, 220, 30);
+  box-shadow: 0 2px 10px rgb(30, 220, 30);
 }
 
 .btns {
